@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="school_blue">#1A237E</color>
+    <color name="school_blue_light">#534BAE</color>
+    <color name="school_blue_dark">#000051</color>
+    <color name="school_green">#1B5E20</color>
+    <color name="school_green_light">#4C8C4A</color>
+    <color name="school_green_dark">#003308</color>
+    <color name="school_cream">#F5F5DC</color>
+    <color name="school_blue_extra_light">#E8EAF6</color>
+    <color name="school_green_extra_light">#E8F5E9</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="grey_text">#424242</color>
+
+    <!-- Primary and Secondary for Theme -->
+    <color name="colorPrimary">@color/school_blue</color>
+    <color name="colorPrimaryVariant">@color/school_blue_dark</color>
+    <color name="colorOnPrimary">@color/white</color>
+    <color name="colorSecondary">@color/school_green</color>
+    <color name="colorSecondaryVariant">@color/school_green_dark</color>
+    <color name="colorOnSecondary">@color/white</color>
+</resources>

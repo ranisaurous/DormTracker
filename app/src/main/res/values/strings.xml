@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Masomo Academy DormTracker</string>
+    <string name="academy_name">Masomo Academy</string>
+    <string name="dorm_tracker">DormTracker</string>
+    <string name="student_portal">Student Portal</string>
+    <string name="administrator_access">Administrator Access</string>
+    <string name="safety_motto">Ensuring safety and accountability</string>
+    <string name="academy_logo">Academy Logo</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+    <string name="system_statistics">System Statistics</string>
+    <string name="gathering_data">Gathering data...</string>
+    <string name="management_console">Management Console</string>
+    <string name="manage_students">Manage Students</string>
+    <string name="view_system_logs">View System Logs</string>
+
+    <!-- Logs Activity -->
+    <string name="system_activity_logs">System Activity Logs</string>
+    <string name="search_student_hint">Search student or admission number...</string>
+    <string name="student_name_label">Student Name</string>
+    <string name="adm_no_label">Adm No</string>
+    <string name="dorm_label">Dorm</string>
+    <string name="action_label">Action</string>
+
+    <!-- Manage Students -->
+    <string name="manage_students_title">Manage Students</string>
+    <string name="add_student_content_description">Add Student</string>
+
+    <!-- Admin Login -->
+    <string name="admin_login_title">Admin Login</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="login_as_administrator">Login as Administrator</string>
+
+    <!-- Add/Edit Student -->
+    <string name="student_details_title">Student Details</string>
+    <string name="admission_number_label">Admission Number</string>
+    <string name="dorm_hostel_label">Dorm / Hostel</string>
+    <string name="save_student_record">Save Student Record</string>
+
+    <!-- Student Login -->
+    <string name="student_login_title">Student Login</string>
+    <string name="student_login_icon_desc">Student Login Icon</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="login_to_dashboard">Login to Dashboard</string>
+
+    <!-- Student Dashboard -->
+    <string name="student_dashboard_title">Student Dashboard</string>
+    <string name="welcome_label">Welcome</string>
+    <string name="student_dashboard_instruction">Select your action below to register your movement.</string>
+    <string name="check_in_night">Check In (Night)</string>
+    <string name="check_out_morning">Check Out (Morning)</string>
+    <string name="checked_in">Checked IN</string>
+    <string name="check_in_failed">Check-in failed</string>
+    <string name="checked_out">Checked OUT</string>
+    <string name="check_out_failed">Check-out failed</string>
+    <string name="deleted_student">Deleted %1$s</string>
+    <string name="delete_failed">Failed to delete %1$s</string>
+    <string name="invalid_login">Invalid admission number or name</string>
+    <string name="update_label">Update</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="student_updated">Student record updated</string>
+    <string name="student_saved">Student record saved</string>
+    <string name="failed_to_save_student">Failed to save student</string>
+    <string name="enter_credentials">Enter email and password</string>
+    <string name="login_failed">Login failed</string>
+    <string name="logout">Logout</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="delete_confirmation_msg">Are you sure you want to delete %1$s?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="no_students_found">No students found</string>
+    <string name="no_logs_found">No activity logs found</string>
+</resources>

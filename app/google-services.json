@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320138471588",
+    "project_id": "dormtracker-f68b8",
+    "storage_bucket": "dormtracker-f68b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320138471588:android:9afca55969fee52e505e31",
+        "android_client_info": {
+          "package_name": "com.example.dormtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPvxfOLwUkmVhP7qqlwfjIGlEt4DWzxUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
